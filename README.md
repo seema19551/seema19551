@@ -13,7 +13,7 @@ SIEM, Network Security, SOC Operations, and Python.
 
 ## 👩‍💻 About Me
 
-- 🎓 B.Tech CSE (IoT)
+- 🎓 B.Tech CSE (cybersecurity)
 - 🔐 Interested in SOC & Blue Team Operations
 - 🛡️ Practical experience with SIEM and cybersecurity projects
 - 📊 Interested in Threat Detection and Log Analysis
